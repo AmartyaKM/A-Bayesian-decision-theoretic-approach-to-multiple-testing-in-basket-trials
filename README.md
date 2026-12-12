@@ -4,7 +4,7 @@ This repository contains the R code and data accompanying the paper:
 
 **[A Bayesian Decision-Theoretic Approach to Multiple Testing in Basket Trials](https://academic.oup.com/biometrics/article/82/2/ujag093/8691902?login=false)**
 
-by Amartya Maulik and Tianjian Zhou, published in *Biometrics*.
+by Amartya Kumar Maulik and Tianjian Zhou, published in *Biometrics*.
 
 ### Files
 
