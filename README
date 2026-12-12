@@ -1,0 +1,16 @@
+--------------
+	README
+--------------
+
+This zip file contains the accompanying R code for the paper "A Bayesian Decision-Theoretic Approach to Multiple Testing in Basket Trials" by Amartya Maulik and Tianjian Zhou.
+
+"vemurafenib_imatinib.R" contains the R code to replicate the vemurafenib and imatinib case studies in the paper.
+
+"dietary.R" contains the R code to replicate the dietary intervention case study in the paper.
+
+“simulation.R” contains the R code for reproducing the 5-basket simulation study with realized sample sizes. For illustration and faster execution, the script runs only Scenario 5 with 20 simulation replicates by default. The scenario and number of replicates can be changed as desired.
+
+In order to replicate these examples, extract the zip file, open the R code file, and execute the code line by line.
+
+"exercise_diet_pulse.rds" is the data for the dietary intervention study, downloaded from https://github.com/oondijo/RandBasketTrials.
+
